@@ -6,7 +6,6 @@ import torchvision.transforms as transforms
 from PIL import Image
 import uvicorn
 
-
 class CheckNumber(nn.Module):
     def __init__(self):
         super().__init__()
@@ -68,3 +67,5 @@ async def predict(file: UploadFile = File(...)):
 
 if __name__ == "__main__":
     uvicorn.run(check_number, host="127.0.0.1", port=8000)
+
+
